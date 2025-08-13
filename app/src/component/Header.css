@@ -1,0 +1,119 @@
+ .logo{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-left: 40px;
+ }
+ .nex{
+  margin-top: 25px;
+ }
+ .navbar {
+   position: fixed;
+   width: 100%;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   background: #333;
+   color: white;
+   padding: 15px 20px;
+}
+
+.logo {
+   font-size: 20px;
+   font-weight: bold;
+}
+
+.nav-links {
+   list-style: none;
+   display: flex;
+   gap: 15px;
+}
+
+.nav-links li {
+   display: inline;
+}
+
+.nav-links a {
+   text-decoration: none;
+   color: white;
+   padding: 10px;
+}
+
+.hamburger {
+   font-size: 24px;
+   display: none;
+   cursor: pointer;
+}
+
+/* Sliding Sidebar */
+.mobile-menu {
+   position: fixed;
+   top: 0;
+   left: -250px; /* Hide sidebar initially */
+   width: 250px;
+   height: 100%;
+   background: #333;
+   padding: 20px;
+   display: none;
+   transition: left 0.3s ease-in-out; /* Smooth sliding animation */
+}
+
+.mobile-menu ul {
+   list-style: none;
+   padding: 0;
+}
+
+.mobile-menu ul li {
+   padding: 10px;
+}
+
+.mobile-menu ul li a {
+   text-decoration: none;
+   color: white;
+   display: block;
+}
+
+/* Show sidebar when active */
+.mobile-menu.active {
+   left: 0;
+}
+
+/* Responsive Styles */
+@media (max-width: 768px) {
+   .nav-links {
+       display: none;
+   }
+
+   .hamburger {
+       display: block;
+   }
+}
+
+ .letter{
+  margin-top: 25px;
+   display: flex;
+   flex-wrap: wrap;
+   gap: 30px;
+ }
+ .butt{
+  margin-top: 25px;
+   display: flex;
+   flex-wrap: wrap;
+   gap: 30px;
+ }
+ .log button{
+  background-color:  #4CAF4F;
+  border-radius: 5px;
+  width: 100px;
+  height: 40px;
+  color: white;
+  border: none;
+ }
+ .Sign button{
+  background: #F5F7FA;
+  border-radius: 5px;
+  width: 100px;
+  height: 40px;
+  color: hsl(120, 96%, 39%);
+  border: none;
+ }

@@ -1,0 +1,51 @@
+.container{
+    background: #263238;
+}
+.firstfott{
+    margin-left: 60px;
+}
+.firstfott h1{
+    color: white;
+}
+.firstfott h1{
+    color: white;
+}
+.img{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+.lastfoot{
+    margin-left: 60px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+.company h1{
+    color: aliceblue;
+}
+.company ul{
+    color: white;
+    list-style: none;
+}
+.support h1{
+    color: aliceblue;
+}
+.support ul{
+    color: white;
+    list-style: none;
+}
+.stay h1{
+    color: aliceblue;
+}
+.stay input{
+    width: 250px;
+    height: 40px;
+    color: white;
+    background-color: #595c5e;
+    border-radius: 5px;
+    border: none;
+}
+.stay :-ms-input-placeholder{
+    color: white;
+}

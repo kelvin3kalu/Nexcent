@@ -1,0 +1,256 @@
+.Container{
+    border: 1px solid black;
+}
+.first-cont{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 150px;
+}
+.first-yarn{
+    margin: 70px;
+}
+.first-image{
+    margin-top: 50px;
+}
+.first-yarn span{
+    color: #4CAF4F;
+}
+.first-yarn h1{
+    font-size: 50px;
+    opacity: 0.5;
+}
+.first-yarn p{
+    opacity: 0.5;
+    font-size: 20px;
+}
+.first-yarn button{
+    background-color: #4CAF4F;
+    width: 100px;
+    height: 35px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
+
+.our{
+    text-align: center;
+}
+.our h1{
+    font-size: 50px;
+    opacity: 0.5;
+}
+.our p{
+    margin-top: 50px;
+    opacity: 0.5;
+    font-size: 20px;
+}
+.logos{
+    display: flex;
+    flex-wrap: wrap;
+    position: relative;
+    justify-content: center;
+    gap: 100px;
+    margin-top: 80px;
+}
+.newcont{
+    display: flex;
+    flex-wrap: wrap;
+    margin-left: 90px;
+    gap: 150px;
+}
+.manage{
+    text-align: center;
+}
+.manage h1{
+    font-size: 50px;
+    opacity: 0.5;
+}
+.manage p{
+    margin-top: 50px;
+    font-size: 20px;
+}
+.pbt{
+    position: relative;
+    justify-content: center;
+    display: flex;
+}
+.peop{
+    text-align: center;
+    word-wrap: break-word;
+    width: 400px;
+}
+.build{
+    text-align: center;
+    word-wrap: break-word;
+    width: 400px;
+}
+.team{
+    text-align: center;
+    word-wrap: break-word;
+    width: 400px;
+}
+.imlo{
+    display: flex;
+    flex-wrap: wrap;
+}
+.lo{
+    width: 400px;
+    word-wrap: break-word;
+    margin-left: 90px;
+}
+.lo h1{
+    font-size: 50px;
+    opacity: 0.5;
+}
+.lo p{
+    margin-top: 50px;
+}
+.lo button{
+    background-color: #4CAF4F;
+    height: 50px;
+    width: 150px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    font-size: 15px;
+    font-weight: 300;
+}
+.new{
+    background-color: rgb(222, 228, 228);
+    border-top-left-radius: 100px;
+}
+.hmb{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 250px;
+}
+.hmb h1{
+    font-size: 40px;
+    opacity: 0.5;
+}
+.hmb span{
+    color: #4CAF4F;
+}
+.new{
+    display: flex;
+    flex-wrap: wrap;
+}
+.we{
+    display: flex;
+    gap: 300px;
+    flex-wrap: wrap;
+}
+.ew{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 300px;
+}
+.club{
+    margin-left: 0px;
+}
+.panform{
+    display: flex;
+    gap: 400px;
+    flex-wrap: wrap;
+    margin-top: 70px;
+}
+.form{
+    background-color: white;
+    width: 330px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(20, 20, 20, 0.1);
+    text-align: center;
+    height: auto;
+}
+.form label{
+    color: #4CAF4F;
+    font-size: 30px;
+}
+#sepre{
+    width: 300px;
+    color: #4CAF4F;
+    font-size: 30px;
+    border-radius: 7px;
+}
+#submit{
+    color: #4CAF4F;
+    font-size: 30px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 40px;
+}
+#submit:hover{
+    background-color: #4CAF4F;
+    color: white;
+}
+.earpod{
+    display: flex;
+    flex-wrap: wrap;
+    height: 600px;
+    gap: 300px;
+    margin-top: 60px;
+    background-color: rgb(230, 226, 226);
+}
+.earcont{
+    margin-top: 90px;
+    width: 500px;
+}
+.podimg{
+    margin-top: 120px;
+    margin-left: 60px;
+}
+.earcont p{
+    color: #717171;
+    font-size: 18px;
+}
+.earcont h2{
+    color: #4CAF4F;
+}
+.podli{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+}
+.lastconst{
+    text-align: center;
+}
+.lastconst h1{
+    font-size: 40px;
+}
+.lastconst p{
+    color: #717171;
+    font-size: 18px;
+}
+.lstimg{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 60px;
+    margin-left: 60px;
+}
+.perr{
+    text-align: center;
+}
+.perr h1{
+    font-family: sans-serif;
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 76px;
+    letter-spacing: 0%;
+    text-align: center;
+
+}
+.perr button{
+    width: 178;
+    height: 52;
+    gap: 8px;
+    padding-top: 14px;
+    padding-right: 32px;
+    padding-bottom: 14px;
+    padding-left: 32px;
+    border-radius: 4px;
+    color: white;
+    border: none;
+    background: #4CAF4F;
+    font-size: 20px;
+}
